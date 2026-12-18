@@ -50,4 +50,4 @@ Run the tests with `python -m pytest`.
 - Trading costs are not included.
 - The sample data comes from [plotly/datasets](https://github.com/plotly/datasets) (MIT).
 
-For learning only. This is not financial advice.
+This is completely a Academic Coursework and is not financial advice.
