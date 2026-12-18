@@ -111,4 +111,4 @@ with trust_tab:
     figure.update_yaxes(title="Average error (%)", rangemode="tozero")
     st.plotly_chart(figure, width="stretch")
 
-st.caption("For learning only. This is not financial advice.")
+st.caption("This is completely a Academic Coursework and is not financial advice.")
